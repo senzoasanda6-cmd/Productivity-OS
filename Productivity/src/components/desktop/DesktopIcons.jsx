@@ -62,3 +62,5 @@ const DesktopIcons = () => {
     </div>
   );
 };
+
+export default DesktopIcons;

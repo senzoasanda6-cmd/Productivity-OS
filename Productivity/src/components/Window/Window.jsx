@@ -69,3 +69,5 @@ const Window = ({ window, children }) => {
     </div>
   );
 };
+
+export default Window;

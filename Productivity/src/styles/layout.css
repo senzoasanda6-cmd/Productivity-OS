@@ -7,23 +7,23 @@
   --dock-height: 70px;
   --taskbar-height: 40px;
   --sidebar-width: 240px;
-  
+
   /* Spacing */
   --spacing-xs: 4px;
   --spacing-sm: 8px;
   --spacing-md: 16px;
   --spacing-lg: 24px;
   --spacing-xl: 32px;
-  
+
   /* Grid */
   --grid-columns: 12;
   --grid-gap: var(--spacing-md);
-  
+
   /* Shadows */
-  --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.15);
-  --shadow-lg: 0 8px 32px rgba(0,0,0,0.2);
-  
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.2);
+
   /* Glass morphism */
   --glass-bg: rgba(255, 255, 255, 0.15);
   --glass-border: rgba(255, 255, 255, 0.2);
@@ -36,14 +36,26 @@
   gap: var(--grid-gap);
 }
 
-.grid-2 { grid-template-columns: repeat(2, 1fr); }
-.grid-3 { grid-template-columns: repeat(3, 1fr); }
-.grid-4 { grid-template-columns: repeat(4, 1fr); }
-.grid-auto { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.grid-auto {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
 
 /* Flexbox Utilities */
-.flex { display: flex; }
-.flex-col { flex-direction: column; }
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
 .flex-center {
   display: flex;
   align-items: center;
@@ -54,9 +66,15 @@
   align-items: center;
   justify-content: space-between;
 }
-.gap-xs { gap: var(--spacing-xs); }
-.gap-sm { gap: var(--spacing-sm); }
-.gap-md { gap: var(--spacing-md); }
+.gap-xs {
+  gap: var(--spacing-xs);
+}
+.gap-sm {
+  gap: var(--spacing-sm);
+}
+.gap-md {
+  gap: var(--spacing-md);
+}
 
 /* Desktop Layout */
 .desktop-environment {
@@ -66,7 +84,7 @@
   right: 0;
   bottom: 0;
   overflow: hidden;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 .desktop {
@@ -89,6 +107,7 @@
   gap: var(--spacing-sm);
   padding: var(--spacing-md);
   background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
   border: 1px solid var(--glass-border);
   border-radius: 20px;
@@ -124,7 +143,7 @@
 }
 
 .dock-icon.active::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -8px;
   left: 50%;
@@ -143,6 +162,7 @@
   right: 0;
   height: var(--taskbar-height);
   background: rgba(30, 30, 30, 0.95);
+  -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: blur(10px);
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
@@ -174,7 +194,7 @@
   display: flex;
   gap: var(--spacing-xs);
   overflow-x: auto;
-  scrollbar-width: none;
+ 
 }
 
 .taskbar-items::-webkit-scrollbar {
@@ -254,6 +274,7 @@
   background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
   border-bottom: 1px solid #dee2e6;
   cursor: move;
+  -webkit-user-select: none;
   user-select: none;
 }
 
@@ -276,28 +297,28 @@
     --dock-height: 60px;
     --taskbar-height: 50px;
   }
-  
+
   .dock {
     bottom: var(--taskbar-height);
     padding: var(--spacing-sm);
   }
-  
+
   .dock-icon {
     width: 40px;
     height: 40px;
   }
-  
+
   .taskbar {
     flex-direction: column;
     height: auto;
     padding: var(--spacing-sm);
   }
-  
+
   .taskbar-items {
     order: 2;
     width: 100%;
   }
-  
+
   .system-tray {
     order: 1;
     width: 100%;
@@ -313,7 +334,7 @@
     background: #2d3748;
     color: white;
   }
-  
+
   .window-header {
     background: linear-gradient(to bottom, #4a5568, #2d3748);
     border-color: #4a5568;
@@ -333,8 +354,12 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .animate-slide-in {

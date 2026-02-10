@@ -1,5 +1,5 @@
 // components/taskbar/Taskbar.jsx
-import { useWindowsStore } from "../../store/useWindowsStore";
+import { useWindowsStore } from "../../stores/useWindowsStore";
 // import { format } from "date-fns";
 
 const Taskbar = () => {
@@ -75,3 +75,5 @@ const Taskbar = () => {
     </div>
   );
 };
+
+export default Taskbar;

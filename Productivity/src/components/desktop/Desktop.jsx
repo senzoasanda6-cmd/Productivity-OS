@@ -1,7 +1,7 @@
 // components/desktop/Desktop.jsx
 import { useEffect } from "react";
 import { useWindowsStore } from "../../stores/useWindowsStore";
-import Window from "../window/Window";
+import Window from "../Window/Window";
 import DesktopIcons from "./DesktopIcons";
 import { useSettingsStore } from "../../stores/useSettingsStore";
 

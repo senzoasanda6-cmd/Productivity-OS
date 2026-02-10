@@ -1,7 +1,7 @@
 // components/dock/Dock.jsx
 import { useState, useRef, useEffect } from "react";
-import { useWindowsStore } from "../../store/useWindowsStore";
-import { useSettingsStore } from "../../store/useSettingsStore";
+import { useWindowsStore } from "../../stores/useWindowsStore";
+import { useSettingsStore } from "../../stores/useSettingsStore";
 import { installedApps } from "../../data/apps";
 import DockIcon from "./DockIcon";
 
@@ -101,3 +101,5 @@ const Dock = () => {
     </div>
   );
 };
+
+export default Dock;
